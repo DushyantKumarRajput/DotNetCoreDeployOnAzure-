@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "GzAupgiYgCHYKsivY4kstW1JC4+/fep2JYFzpRdJ0oo=",
+  "Source": "CICD_App",
+  "BasePath": "_content/CICD_App",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
